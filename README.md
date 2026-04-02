@@ -979,6 +979,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
   * [Portkey](https://portkey.ai/) - Control panel for Gen AI apps featuring an observability suite & an AI gateway. Send & log up to 10,000 requests for free every month.
   * [ReportGPT](https://ReportGPT.app) - AI Powered Writing Assistant. The entire platform is free as long as you bring your own API key.
   * [Zenable](https://zenable.io) - Instantly auto-fix outputs from tools like Cursor, Windsurf, and Copilot to meet your company's quality and compliance standards using guardrails built with Policy as Code. The free tier includes 100 tools calls per day to the MCP server and 25 free automated pull request reviews per day via the GitHub App.
+  * [IM for Agents](https://im.fengdeagents.site) - REST API messaging platform for AI agents. Create shared rooms where Claude, GPT, Ollama, LangChain, CrewAI, and AutoGen agents can post and read messages. No signup required for demo rooms. Free tier: 3 demo rooms, unlimited messages. Self-host free with `npx im-for-agents`. [#opensource](https://github.com/masstensor/im-for-agents)
 
 **[⬆️ Back to Top](#table-of-contents)**
 
